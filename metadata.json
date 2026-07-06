@@ -1,0 +1,8 @@
+{
+  "name": "CityMind AI",
+  "description": "CityMind AI is an AI-powered Decision Intelligence Platform for smart communities, governments, and NGOs, providing predictive analytics, risk monitoring, scenario simulation, and natural language data insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
